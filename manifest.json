@@ -1,0 +1,538 @@
+﻿{
+    "name":  "roblox-vibecoder",
+    "version":  "1.0.0",
+    "description":  "Router maestro + 66 subskills de Roblox + packs de UI locales.",
+    "entry":  "SKILL.md",
+    "skill_count":  66,
+    "categories":  {
+                       "nucleo":  [
+                                      "roblox-luau",
+                                      "roblox-architecture",
+                                      "roblox-luau-architecture",
+                                      "roblox-game-systems",
+                                      "roblox-physics",
+                                      "roblox-input",
+                                      "roblox-networking",
+                                      "roblox-characters-animation",
+                                      "roblox-npc-ai",
+                                      "roblox-combat-systems",
+                                      "roblox-quest-progression-systems",
+                                      "roblox-social-systems",
+                                      "roblox-teleport-matchmaking"
+                                  ],
+                       "datos_economia":  [
+                                              "roblox-data-stores",
+                                              "roblox-datastore-persistence",
+                                              "roblox-economy-balancing",
+                                              "roblox-monetization",
+                                              "roblox-monetization-optimization",
+                                              "roblox-retention-monetization",
+                                              "roblox-text-chat"
+                                          ],
+                       "mundo_contenido":  [
+                                               "roblox-world-building",
+                                               "roblox-world-level-design",
+                                               "roblox-game-ideas",
+                                               "roblox-genre-patterns"
+                                           ],
+                       "presentacion":  [
+                                            "roblox-ui",
+                                            "roblox-ui-implementation",
+                                            "roblox-ui-maker",
+                                            "roblox-ui-packs",
+                                            "roblox-game-ux",
+                                            "roblox-vfx",
+                                            "roblox-audio",
+                                            "roblox-animation-audio-feedback",
+                                            "roblox-localization-accessibility"
+                                        ],
+                       "calidad_seguridad":  [
+                                                 "roblox-security",
+                                                 "roblox-security-economy",
+                                                 "roblox-creator-store-security-audit",
+                                                 "roblox-testing",
+                                                 "roblox-playtest-qa",
+                                                 "roblox-mobile-playtest",
+                                                 "roblox-debugging-bugfix",
+                                                 "roblox-performance",
+                                                 "roblox-performance-optimization",
+                                                 "roblox-code-review",
+                                                 "roblox-code-maintenance-refactor",
+                                                 "roblox-policy-compliance"
+                                             ],
+                       "produccion_operacion":  [
+                                                    "roblox-game-development-lifecycle",
+                                                    "roblox-game-pipeline",
+                                                    "roblox-publishing-discovery",
+                                                    "roblox-release-operations",
+                                                    "roblox-liveops-roadmap",
+                                                    "roblox-analytics-instrumentation",
+                                                    "roblox-analytics-liveops",
+                                                    "roblox-admin-tools-observability",
+                                                    "roblox-community-ops",
+                                                    "roblox-growth-marketing",
+                                                    "roblox-trailer",
+                                                    "roblox-game-score",
+                                                    "roblox-triage",
+                                                    "roblox-to-issues",
+                                                    "roblox-to-prd",
+                                                    "roblox-tooling",
+                                                    "roblox-open-cloud",
+                                                    "roblox-asset-pipeline",
+                                                    "roblox-studio-mcp",
+                                                    "roblox-studio-workflow",
+                                                    "setup-roblox-skills"
+                                                ]
+                   },
+    "skills":  [
+                   {
+                       "name":  "roblox-admin-tools-observability",
+                       "description":  "Design Roblox admin tools and observability systems. Use for safe grant/revoke tools, moderation commands, audit logs, live diagnostics, economy inspection, player support, operational dashboards, and abuse-resistant admin workflows.",
+                       "path":  "skills/roblox-admin-tools-observability/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-analytics-instrumentation",
+                       "description":  "Plan Roblox analytics instrumentation and event logging. Use for retention funnels, first-action timing, tutorial drop-off, economy events, monetization conversion, session milestones, progression analytics, A/B test planning, and live game KPI review.",
+                       "path":  "skills/roblox-analytics-instrumentation/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-analytics-liveops",
+                       "description":  "Analytics and live ops - AnalyticsService economy/funnel/onboarding/progression/custom events, player segments, experience configs via ConfigService, A/B experiments, badges, experience notifications, timed events, daily rewards, season passes. Use when instrumenting a game, tuning economy or onboarding, running A/B tests or feature flags, or planning live events and re-engagement.",
+                       "path":  "skills/roblox-analytics-liveops/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-animation-audio-feedback",
+                       "description":  "Improve Roblox feel through animation, audio, VFX, haptics-like feedback, reward juice, movement feel, combat feedback, UI transitions, emotes, and satisfying loop feedback without hurting mobile performance.",
+                       "path":  "skills/roblox-animation-audio-feedback/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-architecture",
+                       "description":  "Roblox project structure and client/server model - replication, where code and assets belong (ServerScriptService, ReplicatedStorage, StarterPlayer), RunContext, service/controller bootstrapping, player/character lifecycle, CollectionService components, attributes, streaming-safe client code, library choices. Use when starting a project, deciding where code goes, or fixing replication/streaming bugs.",
+                       "path":  "skills/roblox-architecture/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-asset-pipeline",
+                       "description":  "Plan and execute Roblox asset workflows. Use for Creator Store search, inventory/group/universe assets, inserting assets, generated meshes, generated materials, procedural models, uploaded images, thumbnails, icons, decals, style consistency, import security audits, and asset performance budgets.",
+                       "path":  "skills/roblox-asset-pipeline/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-audio",
+                       "description":  "Sound and music - the Audio API (AudioPlayer, AudioEmitter, AudioListener, AudioDeviceOutput, Wire, effects, faders), classic Sound/SoundGroup, 2D vs 3D audio, music and SFX volume, client vs server playback, asset permissions, streaming caveats, voice routing, text-to-speech. Use when adding music, sound effects, spatial audio, mixing, or fixing sounds that don\u0027t play.",
+                       "path":  "skills/roblox-audio/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-characters-animation",
+                       "description":  "Characters and animation - Humanoid properties/states, spawning (LoadCharacterAsync), health and damage, HumanoidDescription appearance, Animator/AnimationTrack playback, priorities and markers, default animation replacement, Tools, TweenService, IKControl, Character Controller Library (beta). Use when changing movement, abilities, damage, respawn, avatars, animations, tweens, or tools/weapons.",
+                       "path":  "skills/roblox-characters-animation/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-code-maintenance-refactor",
+                       "description":  "Maintain and refactor Roblox Luau code safely. Use for technical debt, dead code removal, module boundaries, naming cleanup, duplicate logic, dependency review, regression prevention, and long-term codebase health.",
+                       "path":  "skills/roblox-code-maintenance-refactor/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-code-review",
+                       "description":  "Review Roblox/Luau code for exploits, data loss, memory leaks, performance problems, lifecycle bugs, policy issues, and deprecated or superseded APIs, using a severity-ranked checklist and the full 2026 deprecation map. Use when reviewing a PR or script, auditing a game before launch, modernizing legacy code, or asked what is wrong with some Roblox code.",
+                       "path":  "skills/roblox-code-review/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-combat-systems",
+                       "description":  "Design, implement, and review Roblox combat systems. Use for melee, ranged, abilities, cooldowns, hit detection, damage validation, status effects, enemy AI hooks, combat UI, balance knobs, VFX/SFX, and exploit-resistant remotes.",
+                       "path":  "skills/roblox-combat-systems/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-community-ops",
+                       "description":  "Manage Roblox community operations. Use for player feedback triage, bug reports, feature requests, moderation concerns, sentiment review, update communication, community-to-roadmap conversion, and long-term player trust.",
+                       "path":  "skills/roblox-community-ops/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-creator-store-security-audit",
+                       "description":  "Audit Roblox Creator Store, Toolbox, inventory, group, universe, package, model, UI, gameplay, plugin-like, and other third-party imported assets for malicious or risky scripts. Use whenever Claude imports, inserts, reviews, or trusts Creator Store assets, especially assets with Scripts, LocalScripts, ModuleScripts, hidden descendants, require calls, HTTP, DataStore, remote creation, obfuscated code, or suspicious names.",
+                       "path":  "skills/roblox-creator-store-security-audit/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-datastore-persistence",
+                       "description":  "Design, implement, and review Roblox DataStore persistence. Use for save/load schemas, migrations, autosave, retries, player leave saves, server shutdown saves, rollback-safe state, profile locking, and data-loss debugging.",
+                       "path":  "skills/roblox-datastore-persistence/SKILL.md",
+                       "category":  "datos_economia"
+                   },
+                   {
+                       "name":  "roblox-data-stores",
+                       "description":  "Persistence and cross-server data - DataStoreService (UpdateAsync, retries, budgets, limits), session locking with ProfileStore, schema migrations, OrderedDataStore leaderboards, MemoryStore queues/sorted maps/hash maps, MessagingService, right-to-be-forgotten. Use when saving player data, building leaderboards or queues, or fixing data loss, duplication, or throttling.",
+                       "path":  "skills/roblox-data-stores/SKILL.md",
+                       "category":  "datos_economia"
+                   },
+                   {
+                       "name":  "roblox-debugging-bugfix",
+                       "description":  "Debug and fix Roblox bugs through Studio MCP. Use for repro steps, console errors, script search/read/edit flow, broken UI, failed gameplay systems, data issues, remotes, regressions, root-cause reports, and post-fix verification.",
+                       "path":  "skills/roblox-debugging-bugfix/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-economy-balancing",
+                       "description":  "Balance Roblox economies and progression math. Use for currency sources and sinks, pricing, reward curves, upgrade costs, inflation control, event economies, progression pacing, premium offers, and profitability without pay-to-win pressure.",
+                       "path":  "skills/roblox-economy-balancing/SKILL.md",
+                       "category":  "datos_economia"
+                   },
+                   {
+                       "name":  "roblox-game-development-lifecycle",
+                       "description":  "Orchestrate the full Roblox game development lifecycle. Use as the umbrella entrypoint for broad requests like create a Roblox game, build a new game, continue development, what should we do next, take this from idea to launch, make this game profitable, plan the roadmap, manage production, or maintain a live Roblox game. Routes to the right Roblox specialist skills by GDLC phase.",
+                       "path":  "skills/roblox-game-development-lifecycle/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-game-ideas",
+                       "description":  "Generate or evaluate Roblox game ideas using retention, social, monetization, mobile-first, and first-session best practices. Use when pitching concepts, choosing a game direction, or improving a core loop.",
+                       "path":  "skills/roblox-game-ideas/SKILL.md",
+                       "category":  "mundo_contenido"
+                   },
+                   {
+                       "name":  "roblox-game-pipeline",
+                       "description":  "The end-to-end pipeline for making a Roblox game with your AI agent, from idea to launch and live updates. It runs phases in order (concept and study, design and economy sim, world, models, systems code, UI, VFX, audio, QA, thumbnails and publishing, analytics and live ops) and calls the right skill and tools for each, with standing rules and measured Studio gotchas. Use whenever the developer wants to make, remake, port or clone a Roblox game, start a new game, continue or finish one, plan a game, \"do the whole thing\", or asks what\u0027s next on a game. For one narrow task (just a UI, just an effect) use that skill directly.",
+                       "path":  "skills/roblox-game-pipeline/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-game-score",
+                       "description":  "Make a custom soundtrack for a Roblox game (lobby/zone themes, combat or boss music, intensity layers, reward stingers), generated locally with claude-music (ACE-Step), cut into seamless loops, mastered for game use, uploaded to Roblox and wired with SoundGroups and crossfades. Use when the user wants a custom score, theme song, background music, zone music, menu music or stingers for a game, or asks to replace stock music.",
+                       "path":  "skills/roblox-game-score/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-game-systems",
+                       "description":  "Recipes for common systems built on server authority - currency service and leaderstats, XP/levels, round loops with intermission and teams, validated melee/ranged combat, inventory and tools, soft-currency shops, obby checkpoints, daily rewards, pets. Use when implementing or reviewing gameplay systems such as rounds, combat, weapons, inventories, shops, currencies, or progression.",
+                       "path":  "skills/roblox-game-systems/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-game-ux",
+                       "description":  "Design and critique Roblox game UX, HUDs, menus, onboarding, mobile controls, and progression surfaces. Use when making a Roblox experience feel clear, fast, touch-friendly, and retention-aware.",
+                       "path":  "skills/roblox-game-ux/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-genre-patterns",
+                       "description":  "Apply Roblox genre-specific design patterns. Use for simulator, tycoon, obby, RPG, adventure, pet collector, tower defense, survival, horror, battlegrounds, roleplay, racing, and hybrid genre planning from idea to live ops.",
+                       "path":  "skills/roblox-genre-patterns/SKILL.md",
+                       "category":  "mundo_contenido"
+                   },
+                   {
+                       "name":  "roblox-growth-marketing",
+                       "description":  "Plan Roblox growth marketing and user acquisition. Use for launch campaigns, Roblox sponsored ads, trailers, TikTok/YouTube/influencer outreach, social promotion, creative testing, update promotion, acquisition funnels, retention-aware growth loops, and launch-day push planning.",
+                       "path":  "skills/roblox-growth-marketing/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-input",
+                       "description":  "Player input and cameras across keyboard/mouse, touch, gamepad, VR - Input Action System (InputContext, InputAction, InputBinding), UserInputService (PreferredInput, gameProcessedEvent, mouse lock), ContextActionService, reserved keys, custom cameras with BindToRenderStep. Use when adding controls, keybinds, abilities, vehicles, on-screen buttons, or custom cameras.",
+                       "path":  "skills/roblox-input/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-liveops-roadmap",
+                       "description":  "Plan Roblox live ops, update cadence, event systems, retention milestones, roadmap checkboxes, approval gates, content pacing, Day-1/Day-3/Day-7 hooks, quests, rewards, and release-ready task sequencing.",
+                       "path":  "skills/roblox-liveops-roadmap/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-localization-accessibility",
+                       "description":  "Improve Roblox localization and accessibility readiness. Use for UI text scaling, language-ready copy, icon clarity, color contrast, younger-player comprehension, readable HUDs, input accessibility, and reducing text-heavy onboarding.",
+                       "path":  "skills/roblox-localization-accessibility/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-luau",
+                       "description":  "Modern, type-safe Luau for Roblox, covering --!strict and the new type solver, generics, string interpolation, if-expressions, task library, require-by-string, module/OOP patterns, error handling with retries, buffer/vector, and legacy APIs to avoid. Use when writing, refactoring, or explaining any Roblox script, fixing type errors, or modernizing old Lua code.",
+                       "path":  "skills/roblox-luau/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-luau-architecture",
+                       "description":  "Design, inspect, and refactor Roblox Luau game architecture. Use for ModuleScript/service boundaries, client-server flow, RemoteEvents/RemoteFunctions, ReplicatedStorage organization, reusable systems, script placement, and safe Studio MCP code-edit workflows.",
+                       "path":  "skills/roblox-luau-architecture/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-mobile-playtest",
+                       "description":  "Playtest and QA Roblox experiences for mobile and tablet. Use for device simulator checks, touch controls, safe areas, thumb zones, text readability, orientation, HUD overlap, first-action friction, and mobile performance verification through Studio MCP.",
+                       "path":  "skills/roblox-mobile-playtest/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-monetization",
+                       "description":  "Robux monetization - developer products with idempotent ProcessReceipt, passes, pass free trials, subscriptions, rewarded video ads, personalized shops, regional pricing and trade arbitrage, paid random item policy (PolicyService), commerce products, private servers, Roblox Plus, refunds, age checks and the US 18+ rate. Use when adding purchases, shops, game passes, subscriptions, ads, or loot boxes, or debugging lost/duplicated purchases.",
+                       "path":  "skills/roblox-monetization/SKILL.md",
+                       "category":  "datos_economia"
+                   },
+                   {
+                       "name":  "roblox-monetization-optimization",
+                       "description":  "Optimize Roblox monetization strategy. Use for game passes, developer products, bundles, store UX, pricing ladders, premium anchors, cosmetics, conversion experiments, offer placement, revenue analysis, and fair non-pay-to-win monetization.",
+                       "path":  "skills/roblox-monetization-optimization/SKILL.md",
+                       "category":  "datos_economia"
+                   },
+                   {
+                       "name":  "roblox-networking",
+                       "description":  "Client-server communication - RemoteEvent, UnreliableRemoteEvent, RemoteFunction, what survives serialization, typed remote modules, server validation and rate limiting, bandwidth (deltas, buffers, batching), synced time, Zap/Blink. Use when adding remotes, syncing state to clients, debugging nil/lost remote arguments, or reducing lag and bandwidth.",
+                       "path":  "skills/roblox-networking/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-npc-ai",
+                       "description":  "NPCs and enemy AI - PathfindingService (CreatePath, ComputeAsync, costs, modifiers, links, blocked paths), chase/follow loops, state machines, perception and line of sight, spawning/pooling, scaling to many NPCs. Use when creating enemies, pets, followers, shopkeepers, wave spawners, or fixing NPCs that get stuck, jitter, or lag the server.",
+                       "path":  "skills/roblox-npc-ai/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-open-cloud",
+                       "description":  "Open Cloud REST APIs and HttpService - API keys/OAuth, v2 patterns, data/memory stores from outside, publishMessage, place publishing, server restarts, Luau execution, bans, configs/experiments, notifications, webhooks with roblox-signature verification, rate limits, Secrets. Use when building external tools, dashboards, bots, CI/CD, admin panels, or calling web APIs from a game.",
+                       "path":  "skills/roblox-open-cloud/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-performance",
+                       "description":  "Performance diagnosis and optimization - MicroProfiler, Script Profiler, Developer Console, Scene Analysis, Luau heap and memory categories, memory leaks, network/replication cost, rendering and physics cost, streaming, native codegen, Parallel Luau with Actors. Use when a game lags, stutters, drops FPS, crashes on mobile, has high ping, or before optimizing hot code.",
+                       "path":  "skills/roblox-performance/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-performance-optimization",
+                       "description":  "Analyze and optimize Roblox scene and script performance. Use for mobile frame rate, memory, instance count, rendering cost, physics, particles, lighting, asset budgets, streaming, leaks, and using the rbx-scene-analysis workflow.",
+                       "path":  "skills/roblox-performance-optimization/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-physics",
+                       "description":  "Physics and spatial queries - Raycast/Blockcast/Spherecast, overlap queries, collision groups, Touched pitfalls, collision summaries (impact point/normal/speed), assemblies and welds, mover constraints replacing BodyMovers, mechanical constraints, network ownership, CFrame math, vehicles/projectiles, and server authority (BindToSimulation, prediction, rollback). Use when moving parts, detecting hits, building vehicles or projectiles, or fixing jitter, flinging, or ownership bugs.",
+                       "path":  "skills/roblox-physics/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-playtest-qa",
+                       "description":  "Playtest Roblox experiences through Studio MCP with attention to first-session fun, mobile UX, console errors, progression, social hooks, performance, and exploit-sensitive flows.",
+                       "path":  "skills/roblox-playtest-qa/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-policy-compliance",
+                       "description":  "Review Roblox platform policy and compliance risk. Use for Community Standards, advertising rules, Roblox Economy rules, paid random rewards or gacha odds disclosure, maturity and age labels, IP, privacy, off-platform links, scams, moderation risk, and pre-publish compliance checks.",
+                       "path":  "skills/roblox-policy-compliance/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-publishing-discovery",
+                       "description":  "Prepare Roblox games for publishing and discovery. Use for icon, thumbnail, name, description, store copy, launch positioning, genre fit, CTR improvement, first impression review, and pre-launch page readiness.",
+                       "path":  "skills/roblox-publishing-discovery/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-quest-progression-systems",
+                       "description":  "Design and implement Roblox quests, achievements, collections, unlocks, prestige, daily/weekly goals, progression pacing, reward claims, and objective tracking. Use for short-term and long-term goals tied to retention.",
+                       "path":  "skills/roblox-quest-progression-systems/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-release-operations",
+                       "description":  "Run Roblox release operations. Use for pre-publish checklists, smoke tests, release notes, staged rollout thinking, rollback plans, live issue response, release gates, version readiness, and post-release monitoring.",
+                       "path":  "skills/roblox-release-operations/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-retention-monetization",
+                       "description":  "Plan Roblox retention, progression, live ops, and fair monetization systems. Use when designing daily rewards, content pacing, economy, game passes, developer products, cosmetics, events, or anti-pay-to-win strategy.",
+                       "path":  "skills/roblox-retention-monetization/SKILL.md",
+                       "category":  "datos_economia"
+                   },
+                   {
+                       "name":  "roblox-security",
+                       "description":  "Anti-exploit design - never trust the client, validate every remote argument (NaN, spoofed instances, strings), rate limiting, ProximityPrompt/ClickDetector abuse, network ownership, movement and hit validation, economy/trade duplication, code confidentiality, secure teleports, Device Trust API, heuristics, Ban API. Use when writing server handlers for client input, combat/economy/trading, or reviewing for exploits.",
+                       "path":  "skills/roblox-security/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-security-economy",
+                       "description":  "Build and review Roblox security-sensitive economy systems. Use for currency, inventory, DataStores, trading, purchases, rewards, anti-dupe logic, RemoteEvent validation, server authority, receipt handling, and exploit-resistant progression.",
+                       "path":  "skills/roblox-security-economy/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-social-systems",
+                       "description":  "Design and implement Roblox social systems. Use for parties, clans, groups, friend boosts, gifting, trading, co-op objectives, leaderboards, public celebrations, invites, social retention, and safe player-to-player value exchange.",
+                       "path":  "skills/roblox-social-systems/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-studio-mcp",
+                       "description":  "Drive Roblox Studio from an AI agent via the built-in Studio MCP server - connecting Claude Code, Codex, Cursor, OpenCode, Gemini CLI; tools to explore the DataModel, read/edit scripts, run Luau in edit/server/client, playtest, read output, capture screenshots, simulate input, insert assets. Use when an agent should inspect, modify, or playtest an open Studio place, or to set up the connection.",
+                       "path":  "skills/roblox-studio-mcp/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-studio-workflow",
+                       "description":  "Use Roblox Studio MCP safely and productively from Claude. Use when connecting to Studio, inspecting a Roblox place, editing scripts or instances, inserting assets, generating models/materials, or playtesting through MCP tools.",
+                       "path":  "skills/roblox-studio-workflow/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-teleport-matchmaking",
+                       "description":  "Multi-place and multi-server games - universes and places, TeleportAsync with TeleportOptions (ReservedServerId, VipServerId, specific servers, teleport data), retrying failed teleports, secure access control, lobby-to-match flows, parties and queues, Roblox matchmaking with custom signals, server type detection, data handoff. Use when adding lobbies, match servers, dungeons, parties, server browsers, or customizing server selection.",
+                       "path":  "skills/roblox-teleport-matchmaking/SKILL.md",
+                       "category":  "nucleo"
+                   },
+                   {
+                       "name":  "roblox-testing",
+                       "description":  "Testing Roblox code - testable modules with dependency injection, Jest Lua (runCLI, .spec files), legacy TestEZ, running tests in Studio, via Studio MCP, run-in-roblox, or CI with Open Cloud Luau Execution, Lune for pure Luau, multi-client playtests, QA checklist. Use when adding tests, setting up a test runner or CI, or verifying a gameplay change works.",
+                       "path":  "skills/roblox-testing/SKILL.md",
+                       "category":  "calidad_seguridad"
+                   },
+                   {
+                       "name":  "roblox-text-chat",
+                       "description":  "Chat and text safety - TextChatService (channels, SendAsync, ShouldDeliverCallback, OnIncomingMessage, commands, bubbles, custom UI, platform-integrated chat and TextChannelWindow migration due May 2027), mandatory TextService filtering of any player-authored text, rate limits, privacy checks, PolicyService restrictions, legacy Chat migration. Use when adding chat features or commands, or any feature that shows one player\u0027s text to others (names, signs, notes).",
+                       "path":  "skills/roblox-text-chat/SKILL.md",
+                       "category":  "datos_economia"
+                   },
+                   {
+                       "name":  "roblox-to-issues",
+                       "description":  "Break a Roblox game PRD, roadmap, or plan into small independently-playtestable vertical slices instead of building the whole game at once. Use when the user wants to turn a concept or PRD into buildable tickets, split work into slices, plan what to build next, or stop Claude from trying to build an entire game in one pass. Each slice cuts through client, server, remotes, data, and UI for one small player-facing capability, verified with a Studio playtest.",
+                       "path":  "skills/roblox-to-issues/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-tooling",
+                       "description":  "Professional Roblox toolchain - Studio Script Sync vs Rojo, Rokit, Wally/pesde packages, luau-lsp with sourcemaps, StyLua, selene, darklua, Lune, roblox-ts, .luaurc, git, GitHub Actions CI and Open Cloud publishing. Use when creating a Roblox repo, configuring VS Code/Cursor, adding packages, fixing sourcemap/require typing, or automating builds and deploys.",
+                       "path":  "skills/roblox-tooling/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-to-prd",
+                       "description":  "Turn a Roblox game concept or the current conversation into a short, buildable PRD (game design brief) and publish it to the project tracker. Use when the user wants to lock a chosen concept into a spec before building, write a design brief, or create a PRD for a Roblox game or feature. Pairs with roblox-to-issues, which slices the PRD into vertical slices so the game is built one playable piece at a time instead of all at once.",
+                       "path":  "skills/roblox-to-prd/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-trailer",
+                       "description":  "Make gameplay trailers for Roblox games, end to end. It plans a shot list from the game\u0027s GAME.md, drives the character in a Studio playtest so it looks hand-played (TrailerDriver.luau handles waypoints, prompts, remotes and a drifting third-person camera), adds cinematic camera moves (CameraRig.luau dolly, orbit, crane, push-in and whip, synced to game events), records only the Studio viewport with macOS screencapture, and edits with ffmpeg (speed ramps, whips, crossfades, title cards with emoji, a music bed with ducking and loudnorm). It exports the 30 s 1920x1080 Roblox video thumbnail cut and a 9:16 Shorts/TikTok cut, and runs QA with a contact sheet. Use whenever the user asks for a trailer, promo video, gameplay video, video thumbnail, teaser, TikTok or YouTube Short of a Roblox game, to \"record it\", \"make it look like I\u0027m playing\", \"edit a video of the game\", or to film or capture gameplay or a cinematic flythrough in Studio.",
+                       "path":  "skills/roblox-trailer/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-triage",
+                       "description":  "Triage Roblox game slices and bug reports through a small state machine so only fully-specified, playtestable work gets built. Use when the user wants to review incoming slices or bugs, decide what to build next, prepare a slice for building, mark work ready, or manage the roadmap/issue workflow. Keeps Claude from picking up vague, half-specified work and building the wrong thing.",
+                       "path":  "skills/roblox-triage/SKILL.md",
+                       "category":  "produccion_operacion"
+                   },
+                   {
+                       "name":  "roblox-ui",
+                       "description":  "Responsive cross-platform UI - ScreenGui and safe areas (ScreenInsets), Scale vs Offset, UIListLayout flex/UIFlexItem, constraints, StyleSheets/tokens/themes, RichText, gamepad/touch navigation, UIDragDetector, CanvasGroup, tweens, BillboardGui/SurfaceGui, React-lua/Fusion/Vide. Use when building HUDs, menus, shops, inventories, or fixing UI that breaks on mobile, console, or other screen sizes.",
+                       "path":  "skills/roblox-ui/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-ui-implementation",
+                       "description":  "Implement Roblox UI in Studio. Use for ScreenGui, HUDs, menus, mobile-safe layouts, UI state controllers, touch controls, buttons, progress bars, shop panels, reward surfaces, and verifying UI through Roblox Studio MCP.",
+                       "path":  "skills/roblox-ui-implementation/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-ui-maker",
+                       "description":  "Make Roblox game UI end to end. read the developer\u0027s style reference (stud style by default), source textures from ui-resources.com, take icons ONLY from one licensed vector icon pack the developer owns, build every screen in HTML/CSS with all states, let the developer check and approve it, then export to JSON, upload images, generate and build a real ScreenGui in Studio, wire the runtime UI module, and verify. Use for ANY Roblox UI, GUI, HUD, menu, shop, popup, screen, panel, frame, button, toast, billboard, tutorial card, crate/RNG reel or icon request; when the user mentions \"ui resources\", \"ui-resources\", \"stud style\", \"html ui\", importing a UI into Studio, or gives feedback on a UI\u0027s look.",
+                       "path":  "skills/roblox-ui-maker/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-ui-packs",
+                       "description":  "Local collection of Roblox Studio UI kits, icon packs, vector assets, quest/admin/emote systems, and timer overlays stored in this skill folder. Use when the user asks to use, inspect, or import their local UI packs, icons, stud UI, or starter UI kits into Roblox Studio. MANDATORY for any UI work when a local pack may fit.",
+                       "path":  "skills/roblox-ui-packs/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-vfx",
+                       "description":  "Build Roblox visual effects the way experienced Roblox VFX artists do, covering hits, slashes, explosions, spells, projectiles, beams, trails, auras, pickups, charge-ups, shockwaves, camera shake and impact frames, from layered ParticleEmitters with custom drawn textures and flipbooks, timed by an attribute-driven emit module, checked frame by frame in Studio. Use for ANY Roblox VFX, particle, effect, ability/skill visual, \"make it juicier\", flipbook, particle texture, slash/impact/explosion request, or when matching a reference clip of an effect. Works through a Roblox Studio MCP server (written for the open-source robloxstudio MCP), plain python3 with numpy for textures, and optionally a Blender MCP. Adapted from Roqer\u0027s roblox-animation-vfx skill (MIT).",
+                       "path":  "skills/roblox-vfx/SKILL.md",
+                       "category":  "presentacion"
+                   },
+                   {
+                       "name":  "roblox-world-building",
+                       "description":  "Building worlds with code - parts, models and pivots, materials, Lighting (LightingStyle, Atmosphere, post-processing), day/night, Terrain API, in-game CSG and destruction (GeometryService Subtract/Union/Fragment), ProceduralModel, EditableMesh/EditableImage, particles/beams/trails/highlights. Use when creating maps, environments, lighting, destructible objects, procedural levels, or visual effects.",
+                       "path":  "skills/roblox-world-building/SKILL.md",
+                       "category":  "mundo_contenido"
+                   },
+                   {
+                       "name":  "roblox-world-level-design",
+                       "description":  "Design Roblox worlds, levels, hubs, zones, biomes, obbies, arenas, and exploration spaces. Use for spatial layout, landmarks, player flow, spawn design, objective placement, onboarding paths, traversal, sightlines, social spaces, performance-aware world layout, and guiding players without text.",
+                       "path":  "skills/roblox-world-level-design/SKILL.md",
+                       "category":  "mundo_contenido"
+                   },
+                   {
+                       "name":  "setup-roblox-skills",
+                       "description":  "Bootstrap the Roblox skill pack in a game project by injecting a `## Roblox Skills` block into CLAUDE.md â€” the full game-development lifecycle map, every skill\u0027s purpose, use case, and trigger words, and the next-skill routing so each skill ends by telling the user what to run next. Also records the project\u0027s tracker (GitHub issues or local roadmap), triage labels, and UI design artifact layout. Run once when setting up a Roblox project, or if the skills seem to be missing lifecycle, tracker, label, or routing context.",
+                       "path":  "skills/setup-roblox-skills/SKILL.md",
+                       "category":  "produccion_operacion"
+                   }
+               ],
+    "ui_packs":  {
+                     "guide":  "skills/roblox-ui-packs/USAGE.md",
+                     "assets":  [
+                                    {
+                                        "file":  "Admin Panel Made By ntdggie!.rbxl",
+                                        "type":  "rbxl",
+                                        "size_bytes":  103977,
+                                        "path":  "skills/roblox-ui-packs/Roblox Studio Assets_Kits_Packs/Admin Panel Made By ntdggie!.rbxl"
+                                    },
+                                    {
+                                        "file":  "Exclusive_200_Vector_Pack (1) (2).zip",
+                                        "type":  "zip",
+                                        "size_bytes":  2373308,
+                                        "path":  "skills/roblox-ui-packs/Roblox Studio Assets_Kits_Packs/Exclusive_200_Vector_Pack (1) (2).zip"
+                                    },
+                                    {
+                                        "file":  "Free Icon Pack v3.1 (Basic).zip",
+                                        "type":  "zip",
+                                        "size_bytes":  6372630,
+                                        "path":  "skills/roblox-ui-packs/Roblox Studio Assets_Kits_Packs/Free Icon Pack v3.1 (Basic).zip"
+                                    },
+                                    {
+                                        "file":  "omg emotes woww its mangos.rbxm",
+                                        "type":  "rbxm",
+                                        "size_bytes":  56574,
+                                        "path":  "skills/roblox-ui-packs/Roblox Studio Assets_Kits_Packs/omg emotes woww its mangos.rbxm"
+                                    },
+                                    {
+                                        "file":  "Quest System.rbxm",
+                                        "type":  "rbxm",
+                                        "size_bytes":  83347,
+                                        "path":  "skills/roblox-ui-packs/Roblox Studio Assets_Kits_Packs/Quest System.rbxm"
+                                    },
+                                    {
+                                        "file":  "stud ui pack.rbxm",
+                                        "type":  "rbxm",
+                                        "size_bytes":  77309,
+                                        "path":  "skills/roblox-ui-packs/Roblox Studio Assets_Kits_Packs/stud ui pack.rbxm"
+                                    },
+                                    {
+                                        "file":  "Timer Overlays v1.0.zip",
+                                        "type":  "zip",
+                                        "size_bytes":  198975,
+                                        "path":  "skills/roblox-ui-packs/Roblox Studio Assets_Kits_Packs/Timer Overlays v1.0.zip"
+                                    },
+                                    {
+                                        "file":  "ui kit.rbxm",
+                                        "type":  "rbxm",
+                                        "size_bytes":  38261,
+                                        "path":  "skills/roblox-ui-packs/Roblox Studio Assets_Kits_Packs/ui kit.rbxm"
+                                    }
+                                ]
+                 }
+}
